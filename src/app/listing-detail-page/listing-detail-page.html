@@ -1,0 +1,11 @@
+<div class="content-box">
+  <a routerLink="/listings">
+    <button>Back</button>
+  </a>
+  <p>{{ listings[0].name }}</p>
+  <p>{{ listings[0].description }}</p>
+  <p>${{ listings[0].price }}</p>
+  <a routerLink="/contact/{{ listings[0].id }}">
+    <button>Contact Seller</button>
+  </a>
+</div>

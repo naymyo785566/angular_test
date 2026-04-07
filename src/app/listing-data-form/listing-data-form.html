@@ -1,0 +1,28 @@
+<div class="content-box">
+  <div>
+    <label for="name">Name:</label>
+    <input type="text" id="name" [value]="name()" (input)="name.set($any($event.target).value)" />
+  </div>
+  <div>
+    <label for="description">Description:</label>
+    <textarea
+      id="description"
+      rows="5"
+      cols="20"
+      [value]="description()"
+      (input)="description.set($any($event.target).value)"
+    ></textarea>
+  </div>
+  <div>
+    <label for="price">Price:</label>
+    <input
+      type="number"
+      id="price"
+      [value]="price()"
+      (input)="price.set(+$any($event.target).value)"
+    />
+  </div>
+  <button (click)="onClickButton()">
+    {{ buttonText }}
+  </button>
+</div>
